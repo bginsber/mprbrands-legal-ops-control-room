@@ -3,88 +3,82 @@
   <head>
     <meta charset="utf-8">
     <meta name="viewport" content="width=device-width, initial-scale=1">
-    <title>Legal Operations Control Room</title>
+    <title>Workflow Automation Studio</title>
     <link rel="stylesheet" href="styles.css">
   </head>
   <body>
-    <main class="shell">
-      <section class="dashboard" aria-labelledby="page-title">
+    <main class="app-shell">
+      <section class="studio" aria-labelledby="page-title">
         <header class="topbar">
           <div>
-            <p class="eyebrow">Portfolio demo - public brand context, fictional operational data</p>
-            <h1 id="page-title">Legal Operations Control Room</h1>
+            <p class="eyebrow">Ben Ginsberg - AI Legal Analyst portfolio demo</p>
+            <h1 id="page-title">Workflow Automation Studio</h1>
+            <p class="positioning">From ambiguous operations request to governed, tested automation prototype.</p>
           </div>
           <div class="filters" aria-label="Dashboard filters">
             <label>
-              Workstream
-              <select id="filterWorkstream">
-                <option value="all">All workstreams</option>
+              Stage
+              <select id="filterStage">
+                <option value="all">All stages</option>
               </select>
             </label>
             <label>
-              Urgency
-              <select id="filterUrgency">
-                <option value="all">All urgency levels</option>
-                <option value="overdue">Overdue</option>
-                <option value="7">Due in 7 days</option>
-                <option value="30">Due in 30 days</option>
+              Priority
+              <select id="filterPriority">
+                <option value="all">All priorities</option>
               </select>
             </label>
-            <label class="toggle">
-              <input id="showClosed" type="checkbox">
-              Show completed
+            <label>
+              Risk
+              <select id="filterRisk">
+                <option value="all">All risk levels</option>
+              </select>
+            </label>
+            <label>
+              Solution
+              <select id="filterSolution">
+                <option value="all">All solution types</option>
+              </select>
             </label>
           </div>
         </header>
 
-        <section class="metrics" aria-label="Legal operations metrics">
+        <section class="metrics" aria-label="Workflow studio metrics">
           <article>
             <span id="metricOpen">0</span>
-            <p>Open requests</p>
+            <p>open opportunities</p>
           </article>
           <article>
-            <span id="metricOverdue">0</span>
-            <p>Overdue items</p>
+            <span id="metricHours">0</span>
+            <p>manual hours saved</p>
           </article>
           <article>
-            <span id="metricUpcoming">0</span>
-            <p>Upcoming deadlines</p>
+            <span id="metricTesting">0</span>
+            <p>prototypes in testing</p>
           </article>
           <article>
-            <span id="metricSpend">$0</span>
-            <p>Outside counsel spend</p>
+            <span id="metricGovernance">0</span>
+            <p>governance reviews pending</p>
+          </article>
+          <article>
+            <span id="metricPatterns">0</span>
+            <p>reusable patterns created</p>
           </article>
         </section>
 
-        <section class="brand-context" aria-label="Public brand context">
-          <span>Public brand context</span>
-          <p>The Good Feet Store</p>
-          <p>Dr.'s Own</p>
-          <p>ING Source</p>
-          <p>Stretch*d</p>
-          <p>Compression Health</p>
+        <section class="notice" aria-label="Demo guardrails">
+          <strong>Demo guardrails:</strong>
+          fictional neutral workflow data, no confidential data, no production access, and no legal advice. The scenario shows how a candidate can bridge senior stakeholders, Technology, Knowledge, Security, and Risk partners.
         </section>
 
         <section class="workspace">
-          <div class="modules" id="modules" aria-label="Dashboard modules"></div>
+          <div class="modules" id="modules" aria-label="Workflow automation modules"></div>
           <aside class="detail-panel" id="detailPanel" aria-live="polite">
             <p class="panel-kicker">Selected item</p>
-            <h2>Select a dashboard item</h2>
-            <p class="muted">Choose any open request, deadline, matter, or tracker row to see the next step, risk note, owner, and escalation path.</p>
+            <h2>Select a workflow item</h2>
+            <p class="muted">Choose any module row to see next step, risk/governance note, stakeholder or owner, escalation path, and recommended technical approach.</p>
           </aside>
         </section>
-      </section>
-
-      <section class="demonstrates" aria-labelledby="demo-title">
-        <h2 id="demo-title">What this demonstrates</h2>
-        <div class="demo-grid">
-          <p><strong>Intake discipline:</strong> routine legal requests are captured with source, owner, status, and next step.</p>
-          <p><strong>Deadline visibility:</strong> contracts, compliance reminders, IP placeholders, and legal hold tasks sit in one reportable view.</p>
-          <p><strong>Matter ownership:</strong> each row has an accountable owner, priority, deadline, and clear escalation path.</p>
-          <p><strong>Contract/compliance tracking:</strong> renewal windows and regulatory placeholders are tracked without implying legal advice.</p>
-          <p><strong>Outside counsel coordination:</strong> spend, invoice review, and budget touchpoints are visible for attorney review.</p>
-          <p><strong>Repeatable workflow thinking:</strong> recurring request patterns become candidates for templates, checklists, and playbooks.</p>
-        </div>
       </section>
     </main>
     <script src="app.js"></script>
